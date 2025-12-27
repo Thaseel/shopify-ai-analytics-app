@@ -1,0 +1,54 @@
+<h1>Ask a Question</h1>
+<p>Send a question to <code>/api/v1/questions</code> and see the response here.</p>
+<form id="ask-form">
+  <label>Store ID:
+    <input type="text" id="store_id" value="test.myshopify.com" />
+  </label>
+
+  <label>Question:
+    <textarea id="question">How much inventory should I reorder for next week?</textarea>
+  </label>
+
+  <button type="submit">Ask</button>
+</form>
+
+<h2>Response</h2>
+<div id="result"><em>No response yet.</em></div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const form = document.getElementById('ask-form');
+  const resultEl = document.getElementById('result');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const store_id = document.getElementById('store_id').value;
+    const question = document.getElementById('question').value;
+    resultEl.textContent = 'Processing...';
+
+    const tokenMeta = document.querySelector('meta[name="csrf-token"]');
+    const token = tokenMeta ? tokenMeta.getAttribute('content') : '';
+
+    try {
+      const res = await fetch('/api/v1/questions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json',
+          'X-CSRF-Token': token
+        },
+        body: JSON.stringify({ store_id, question })
+      });
+
+      const json = await res.json().catch(() => ({ error: 'Invalid JSON response' }));
+
+      if (!res.ok) {
+        resultEl.innerHTML = `<pre class="error">${JSON.stringify(json, null, 2)}</pre>`;
+      } else {
+        resultEl.innerHTML = `<pre>${JSON.stringify(json, null, 2)}</pre>`;
+      }
+    } catch (err) {
+      resultEl.innerHTML = `<pre class="error">Request failed: ${err}</pre>`;
+    }
+  });
+});
+</script>

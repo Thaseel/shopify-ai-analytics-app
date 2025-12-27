@@ -252,3 +252,68 @@ Processing by Api::V1::QuestionsController#create as */*
 Completed 200 OK in 5ms (Views: 0.1ms | ActiveRecord: 1.5ms | Allocations: 1490)
 
 
+Started GET "/api/v1/health" for ::1 at 2025-12-27 19:55:25 +0530
+Processing by Api::V1::HealthController#check as HTML
+Completed 200 OK in 3ms (Views: 0.2ms | ActiveRecord: 0.0ms | Allocations: 2713)
+
+
+Started GET "/" for ::1 at 2025-12-27 19:55:28 +0530
+Processing by PagesController#ask as HTML
+Completed 204 No Content in 0ms (ActiveRecord: 0.0ms | Allocations: 94)
+
+
+Started GET "/" for ::1 at 2025-12-27 19:55:33 +0530
+Processing by PagesController#ask as HTML
+Completed 204 No Content in 0ms (ActiveRecord: 0.0ms | Allocations: 28)
+
+
+Started GET "/" for 127.0.0.1 at 2025-12-27 19:55:45 +0530
+Processing by PagesController#ask as HTML
+Completed 204 No Content in 0ms (ActiveRecord: 0.0ms | Allocations: 26)
+
+
+Started GET "/" for 127.0.0.1 at 2025-12-27 19:57:38 +0530
+Processing by PagesController#ask as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/ask.html.erb within layouts/application
+  Rendered pages/ask.html.erb within layouts/application (Duration: 0.8ms | Allocations: 463)
+  Rendered layout layouts/application.html.erb (Duration: 1.2ms | Allocations: 775)
+Completed 200 OK in 10ms (Views: 3.3ms | ActiveRecord: 0.0ms | Allocations: 6469)
+
+
+Started POST "/api/v1/questions" for 127.0.0.1 at 2025-12-27 19:57:49 +0530
+Processing by Api::V1::QuestionsController#create as JSON
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (1.3ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 14:27:49.899051"], ["updated_at", "2025-12-27 14:27:49.899051"]]
+  [1m[36mTRANSACTION (1.1ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (1.6ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Based on sales from the last 30 days, you sell an average of 10.5 units per day of 'Premium Wireless Headphones'. With 42 units currently in stock, we recommend ordering 46 additional units to cover next week's demand with a 20% safety buffer.\",\"confidence\":\"high\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_sold_last_30_days,\\n                    AVG(quantity) as avg_daily_sales,\\n                    inventory_level\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 30 day)\\n                GROUP BY product_id, product_title, inventory_level\\n                ORDER BY avg_daily_sales DESC\\n                LIMIT 10\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 14:27:49.907669"], ["id", 10]]
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 136ms (Views: 0.1ms | ActiveRecord: 24.7ms | Allocations: 31256)
+
+
+Started POST "/api/v1/questions" for 127.0.0.1 at 2025-12-27 19:58:20 +0530
+Processing by Api::V1::QuestionsController#create as JSON
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"Which products are likely to go out of stock in 7 days?"}
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (1.0ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "Which products are likely to go out of stock in 7 days?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 14:28:20.917251"], ["updated_at", "2025-12-27 14:28:20.917251"]]
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.4ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Great news! No products are at immediate risk of going out of stock within the next 7 days.\",\"confidence\":\"high\",\"shopifyql_query\":\"WITH daily_sales AS (\\n                    SELECT \\n                        product_id,\\n                        DATE(created_at) as sale_date,\\n                        SUM(quantity) as daily_quantity\\n                    FROM orders\\n                    WHERE created_at \\u003e= date_sub(now(), interval 7 day)\\n                    GROUP BY product_id, DATE(created_at)\\n                )\\n                SELECT \\n                    p.title as product_title,\\n                    p.inventory_quantity,\\n                    AVG(ds.daily_quantity) as avg_daily_sales,\\n                    p.inventory_quantity / NULLIF(AVG(ds.daily_quantity), 0) as days_until_stockout\\n                FROM daily_sales ds\\n                JOIN products p ON ds.product_id = p.id\\n                GROUP BY p.id, p.title, p.inventory_quantity\\n                HAVING days_until_stockout \\u003c= 7\\n                ORDER BY days_until_stockout ASC\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 14:28:20.925100"], ["id", 11]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 12ms (Views: 0.2ms | ActiveRecord: 2.7ms | Allocations: 1675)
+
+
+Started POST "/api/v1/questions" for 127.0.0.1 at 2025-12-27 19:58:35 +0530
+Processing by Api::V1::QuestionsController#create as JSON
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"What were my top 5 selling products last week?"}
+  [1m[36mTRANSACTION (1.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (1.0ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "What were my top 5 selling products last week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 14:28:35.103751"], ["updated_at", "2025-12-27 14:28:35.103751"]]
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.4ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Here are your top 5 selling products from the last 7 days:\\n1. Organic Cotton T-Shirt: 187 units ($3740.00)\\n2. Premium Wireless Headphones: 152 units ($22800.00)\\n3. Stainless Steel Water Bottle: 134 units ($4020.00)\\n4. Yoga Mat Premium: 89 units ($3560.00)\\n5. Smart Fitness Watch: 76 units ($15200.00)\\nTotal revenue from these products: $49320.00\",\"confidence\":\"medium\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_quantity,\\n                    SUM(total_price) as total_revenue,\\n                    COUNT(DISTINCT order_id) as order_count\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 7 day)\\n                GROUP BY product_id, product_title\\n                ORDER BY total_quantity DESC\\n                LIMIT 5\",\"data_points\":{\"top_products\":[{\"name\":\"Organic Cotton T-Shirt\",\"sales\":187,\"revenue\":3740.0},{\"name\":\"Premium Wireless Headphones\",\"sales\":152,\"revenue\":22800.0},{\"name\":\"Stainless Steel Water Bottle\",\"sales\":134,\"revenue\":4020.0},{\"name\":\"Yoga Mat Premium\",\"sales\":89,\"revenue\":3560.0},{\"name\":\"Smart Fitness Watch\",\"sales\":76,\"revenue\":15200.0}],\"time_period\":\"7 days\",\"total_revenue\":49320.0}}"], ["status", "completed"], ["updated_at", "2025-12-27 14:28:35.111073"], ["id", 12]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 11ms (Views: 0.3ms | ActiveRecord: 3.6ms | Allocations: 1723)
+
+
