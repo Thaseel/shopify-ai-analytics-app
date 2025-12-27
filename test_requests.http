@@ -1,0 +1,52 @@
+### Health Checks
+GET http://localhost:3000/api/v1/health
+Accept: application/json
+
+###
+GET http://localhost:5001/health
+Accept: application/json
+
+### Test 1: Inventory Projection
+POST http://localhost:3000/api/v1/questions
+Content-Type: application/json
+
+{
+    "store_id": "demo-store.myshopify.com",
+    "question": "How much inventory should I reorder for next week?"
+}
+
+### Test 2: Top Products
+POST http://localhost:3000/api/v1/questions
+Content-Type: application/json
+
+{
+    "store_id": "demo-store.myshopify.com",
+    "question": "What were my top selling products last week?"
+}
+
+### Test 3: Stockout Prediction
+POST http://localhost:3000/api/v1/questions
+Content-Type: application/json
+
+{
+    "store_id": "demo-store.myshopify.com",
+    "question": "Which products are likely to go out of stock in 7 days?"
+}
+
+### Test 4: General Analytics
+POST http://localhost:3000/api/v1/questions
+Content-Type: application/json
+
+{
+    "store_id": "demo-store.myshopify.com",
+    "question": "How many orders did I get last month?"
+}
+
+### Test 5: Sales Trend
+POST http://localhost:3000/api/v1/questions
+Content-Type: application/json
+
+{
+    "store_id": "demo-store.myshopify.com",
+    "question": "What were my sales trends in the last 30 days?"
+}

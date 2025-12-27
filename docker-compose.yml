@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14-alpine
+    container_name: shopify_analytics_postgres
+    environment:
+      POSTGRES_PASSWORD: password
+      POSTGRES_USER: postgres
+      POSTGRES_DB: shopify_analytics_development
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  rails_api:
+    build:
+      context: ./shopify_analytics_api
+      dockerfile: ../Dockerfile.rails
+    container_name: shopify_analytics_rails
+    command: bundle exec rails s -p 3000 -b '0.0.0.0'
+    volumes:
+      - ./shopify_analytics_api:/app
+      - rails_gems:/usr/local/bundle
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_USERNAME: postgres
+      DATABASE_PASSWORD: password
+      RAILS_ENV: development
+      AI_SERVICE_URL: http://python_ai:5001
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  python_ai:
+    build:
+      context: ./ai_service
+      dockerfile: ../Dockerfile.python
+    container_name: shopify_analytics_python
+    command: uvicorn main:app --host 0.0.0.0 --port 5001 --reload
+    volumes:
+      - ./ai_service:/app
+    ports:
+      - "5001:5001"
+    environment:
+      PORT: 5001
+      PYTHON_ENV: development
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  postgres_data:
+  rails_gems:

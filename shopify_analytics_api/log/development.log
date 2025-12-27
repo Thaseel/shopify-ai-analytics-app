@@ -1,0 +1,254 @@
+Started GET "/" for 127.0.0.1 at 2025-12-27 17:40:13 +0530
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /opt/homebrew/lib/ruby/gems/3.1.0/gems/railties-7.0.10/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /opt/homebrew/lib/ruby/gems/3.1.0/gems/railties-7.0.10/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.9ms | Allocations: 528)
+Completed 200 OK in 9ms (Views: 3.0ms | ActiveRecord: 0.0ms | Allocations: 5618)
+
+
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:26 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:29 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:29 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:30 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:30 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:30 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:30 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started GET "/api/v1/questions" for 127.0.0.1 at 2025-12-27 17:41:30 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/v1/questions"):
+  
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:43:12 +0530
+Processing by Api::V1::QuestionsController#create as */*
+Filter chain halted as :validate_input rendered or redirected
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 321)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:44:59 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 789)
+
+
+Started GET "/Users/thaseel/Projects/shopify-ai-analytics-app/shopify_analytics_api/app/models/application_record.rb" for ::1 at 2025-12-27 17:45:11 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/Users/thaseel/Projects/shopify-ai-analytics-app/shopify_analytics_api/app/models/application_record.rb"):
+  
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:48:11 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"tes1t.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 5ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1797)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:48:16 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 3ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1708)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:48:27 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 6ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1708)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 127.0.0.1 at 2025-12-27 17:48:57 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 127.0.0.1 at 2025-12-27 17:49:04 +0530
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /opt/homebrew/lib/ruby/gems/3.1.0/gems/railties-7.0.10/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /opt/homebrew/lib/ruby/gems/3.1.0/gems/railties-7.0.10/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.9ms | Allocations: 276)
+Completed 200 OK in 2ms (Views: 1.7ms | ActiveRecord: 0.0ms | Allocations: 980)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 127.0.0.1 at 2025-12-27 17:49:04 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:49:16 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 3ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1765)
+
+
+Started GET "/api/v1/health" for ::1 at 2025-12-27 17:51:45 +0530
+Processing by Api::V1::HealthController#check as HTML
+Completed 200 OK in 1ms (Views: 0.3ms | ActiveRecord: 0.0ms | Allocations: 315)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 17:52:41 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+Completed 500 Internal Server Error in 3ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1740)
+
+
+  [1m[35m (73.1ms)[0m  [1m[35mCREATE DATABASE "shopify_analytics_development" ENCODING = 'unicode'[0m
+  [1m[35m (2.3ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY)[0m
+  [1m[35m (1.2ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3190633172949129705)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Migrating to CreateAnalyticsLogs (20240101000000)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[35m (1.6ms)[0m  [1m[35mCREATE TABLE "analytics_logs" ("id" bigserial primary key, "store_id" character varying NOT NULL, "question" text NOT NULL, "response" text, "status" character varying DEFAULT 'processing', "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[35m (0.4ms)[0m  [1m[35mCREATE INDEX "index_analytics_logs_on_store_id" ON "analytics_logs" ("store_id")[0m
+  [1m[35m (0.4ms)[0m  [1m[35mCREATE INDEX "index_analytics_logs_on_status" ON "analytics_logs" ("status")[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ($1) RETURNING "version"[0m  [["version", "20240101000000"]]
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT "ar_internal_metadata".* FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = $1 LIMIT $2[0m  [["key", "environment"], ["LIMIT", 1]]
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.2ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ($1, $2, $3, $4) RETURNING "key"[0m  [["key", "environment"], ["value", "development"], ["created_at", "2025-12-27 12:29:25.731579"], ["updated_at", "2025-12-27 12:29:25.731579"]]
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(3190633172949129705)[0m
+  [1m[35m (47.7ms)[0m  [1m[35mCREATE DATABASE "shopify_analytics_test" ENCODING = 'unicode'[0m
+  [1m[35m (2.3ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY)[0m
+  [1m[35m (1.4ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(696264550232179740)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Migrating to CreateAnalyticsLogs (20240101000000)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[35m (1.7ms)[0m  [1m[35mCREATE TABLE "analytics_logs" ("id" bigserial primary key, "store_id" character varying NOT NULL, "question" text NOT NULL, "response" text, "status" character varying DEFAULT 'processing', "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL)[0m
+  [1m[35m (0.4ms)[0m  [1m[35mCREATE INDEX "index_analytics_logs_on_store_id" ON "analytics_logs" ("store_id")[0m
+  [1m[35m (0.5ms)[0m  [1m[35mCREATE INDEX "index_analytics_logs_on_status" ON "analytics_logs" ("status")[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ($1) RETURNING "version"[0m  [["version", "20240101000000"]]
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT "ar_internal_metadata".* FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = $1 LIMIT $2[0m  [["key", "environment"], ["LIMIT", 1]]
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.2ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ($1, $2, $3, $4) RETURNING "key"[0m  [["key", "environment"], ["value", "test"], ["created_at", "2025-12-27 12:29:25.820090"], ["updated_at", "2025-12-27 12:29:25.820090"]]
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mCOMMIT[0m
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_advisory_unlock(696264550232179740)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3190633172949129705)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT "ar_internal_metadata".* FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = $1 LIMIT $2[0m  [["key", "environment"], ["LIMIT", 1]]
+  [1m[35m (0.3ms)[0m  [1m[34mSELECT pg_advisory_unlock(3190633172949129705)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(696264550232179740)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT "ar_internal_metadata".* FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = $1 LIMIT $2[0m  [["key", "environment"], ["LIMIT", 1]]
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_advisory_unlock(696264550232179740)[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:00:07 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (3.3ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:30:07.993192"], ["updated_at", "2025-12-27 12:30:07.993192"]]
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[35mCOMMIT[0m
+Completed 500 Internal Server Error in 91ms (Views: 5.9ms | ActiveRecord: 21.9ms | Allocations: 31120)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:00:36 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (3.4ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:30:36.773679"], ["updated_at", "2025-12-27 12:30:36.773679"]]
+  [1m[36mTRANSACTION (1.5ms)[0m  [1m[35mCOMMIT[0m
+Completed 500 Internal Server Error in 9ms (Views: 0.1ms | ActiveRecord: 5.0ms | Allocations: 842)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:05:44 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.7ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:35:44.690334"], ["updated_at", "2025-12-27 12:35:44.690334"]]
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT[0m
+AI service request failed: Errno::ECONNREFUSED Failed to open TCP connection to localhost:5001 (Connection refused - connect(2) for "localhost" port 5001)
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.9ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Sorry, I encountered an error processing your question. Please try again.\",\"confidence\":\"low\",\"error\":\"Failed to open TCP connection to localhost:5001 (Connection refused - connect(2) for \\\"localhost\\\" port 5001)\"}"], ["status", "failed"], ["updated_at", "2025-12-27 12:35:44.712197"], ["id", 3]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 503 Service Unavailable in 105ms (Views: 0.1ms | ActiveRecord: 22.3ms | Allocations: 33747)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:06:24 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.7ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:36:25.019684"], ["updated_at", "2025-12-27 12:36:25.019684"]]
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (1.0ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Based on sales from the last 30 days, you sell an average of 10.5 units per day of 'Premium Wireless Headphones'. With 42 units currently in stock, we recommend ordering 46 additional units to cover next week's demand with a 20% safety buffer.\",\"confidence\":\"high\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_sold_last_30_days,\\n                    AVG(quantity) as avg_daily_sales,\\n                    inventory_level\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 30 day)\\n                GROUP BY product_id, product_title, inventory_level\\n                ORDER BY avg_daily_sales DESC\\n                LIMIT 10\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:36:25.029862"], ["id", 4]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 21ms (Views: 0.2ms | ActiveRecord: 7.8ms | Allocations: 5326)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:09:37 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"Which products are likely to go out of stock in 7 days?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.4ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "Which products are likely to go out of stock in 7 days?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:39:37.076401"], ["updated_at", "2025-12-27 12:39:37.076401"]]
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.5ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Great news! No products are at immediate risk of going out of stock within the next 7 days.\",\"confidence\":\"high\",\"shopifyql_query\":\"WITH daily_sales AS (\\n                    SELECT \\n                        product_id,\\n                        DATE(created_at) as sale_date,\\n                        SUM(quantity) as daily_quantity\\n                    FROM orders\\n                    WHERE created_at \\u003e= date_sub(now(), interval 7 day)\\n                    GROUP BY product_id, DATE(created_at)\\n                )\\n                SELECT \\n                    p.title as product_title,\\n                    p.inventory_quantity,\\n                    AVG(ds.daily_quantity) as avg_daily_sales,\\n                    p.inventory_quantity / NULLIF(AVG(ds.daily_quantity), 0) as days_until_stockout\\n                FROM daily_sales ds\\n                JOIN products p ON ds.product_id = p.id\\n                GROUP BY p.id, p.title, p.inventory_quantity\\n                HAVING days_until_stockout \\u003c= 7\\n                ORDER BY days_until_stockout ASC\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:39:37.079870"], ["id", 5]]
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 6ms (Views: 0.1ms | ActiveRecord: 2.7ms | Allocations: 1513)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:10:00 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"What were my top 5 selling products last week?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.5ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "What were my top 5 selling products last week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:40:00.269157"], ["updated_at", "2025-12-27 12:40:00.269157"]]
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.4ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Here are your top 5 selling products from the last 7 days:\\n1. Organic Cotton T-Shirt: 187 units ($3740.00)\\n2. Premium Wireless Headphones: 152 units ($22800.00)\\n3. Stainless Steel Water Bottle: 134 units ($4020.00)\\n4. Yoga Mat Premium: 89 units ($3560.00)\\n5. Smart Fitness Watch: 76 units ($15200.00)\\nTotal revenue from these products: $49320.00\",\"confidence\":\"medium\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_quantity,\\n                    SUM(total_price) as total_revenue,\\n                    COUNT(DISTINCT order_id) as order_count\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 7 day)\\n                GROUP BY product_id, product_title\\n                ORDER BY total_quantity DESC\\n                LIMIT 5\",\"data_points\":{\"top_products\":[{\"name\":\"Organic Cotton T-Shirt\",\"sales\":187,\"revenue\":3740.0},{\"name\":\"Premium Wireless Headphones\",\"sales\":152,\"revenue\":22800.0},{\"name\":\"Stainless Steel Water Bottle\",\"sales\":134,\"revenue\":4020.0},{\"name\":\"Yoga Mat Premium\",\"sales\":89,\"revenue\":3560.0},{\"name\":\"Smart Fitness Watch\",\"sales\":76,\"revenue\":15200.0}],\"time_period\":\"7 days\",\"total_revenue\":49320.0}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:40:00.273346"], ["id", 6]]
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 6ms (Views: 0.1ms | ActiveRecord: 2.3ms | Allocations: 1728)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:10:55 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder based on last 30 days sales?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.4ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder based on last 30 days sales?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:40:55.723698"], ["updated_at", "2025-12-27 12:40:55.723698"]]
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.5ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Based on sales from the last 30 days, you sell an average of 10.5 units per day of 'Premium Wireless Headphones'. With 42 units currently in stock, we recommend ordering 46 additional units to cover next week's demand with a 20% safety buffer.\",\"confidence\":\"high\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_sold_last_30_days,\\n                    AVG(quantity) as avg_daily_sales,\\n                    inventory_level\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 30 day)\\n                GROUP BY product_id, product_title, inventory_level\\n                ORDER BY avg_daily_sales DESC\\n                LIMIT 10\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:40:55.727294"], ["id", 7]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 6ms (Views: 0.1ms | ActiveRecord: 2.1ms | Allocations: 1510)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:11:44 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"How much inventory should I reorder for next week?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.3ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "How much inventory should I reorder for next week?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:41:44.576016"], ["updated_at", "2025-12-27 12:41:44.576016"]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (2.6ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Based on sales from the last 30 days, you sell an average of 10.5 units per day of 'Premium Wireless Headphones'. With 42 units currently in stock, we recommend ordering 46 additional units to cover next week's demand with a 20% safety buffer.\",\"confidence\":\"high\",\"shopifyql_query\":\"SELECT \\n                    product_title,\\n                    SUM(quantity) as total_sold_last_30_days,\\n                    AVG(quantity) as avg_daily_sales,\\n                    inventory_level\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 30 day)\\n                GROUP BY product_id, product_title, inventory_level\\n                ORDER BY avg_daily_sales DESC\\n                LIMIT 10\",\"data_points\":{\"product_title\":\"Premium Wireless Headphones\",\"total_sold_last_30_days\":315,\"avg_daily_sales\":10.5,\"inventory_level\":42,\"time_period\":\"30 days\",\"reorder_recommendation\":74}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:41:44.579466"], ["id", 8]]
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 8ms (Views: 0.1ms | ActiveRecord: 4.0ms | Allocations: 1491)
+
+
+Started POST "/api/v1/questions" for ::1 at 2025-12-27 18:12:42 +0530
+Processing by Api::V1::QuestionsController#create as */*
+  Parameters: {"store_id"=>"test.myshopify.com", "question"=>"Which customers placed repeat orders in the last 90 days?"}
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Create (0.3ms)[0m  [1m[32mINSERT INTO "analytics_logs" ("store_id", "question", "response", "status", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"[0m  [["store_id", "test.myshopify.com"], ["question", "Which customers placed repeat orders in the last 90 days?"], ["response", nil], ["status", "processing"], ["created_at", "2025-12-27 12:42:42.655085"], ["updated_at", "2025-12-27 12:42:42.655085"]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN[0m
+  [1m[36mAnalyticsLog Update (0.4ms)[0m  [1m[33mUPDATE "analytics_logs" SET "response" = $1, "status" = $2, "updated_at" = $3 WHERE "analytics_logs"."id" = $4[0m  [["response", "{\"answer\":\"Here's your store performance for the last 30 days:\\n• Total Orders: 215\\n• Total Revenue: $42850.75\\n• Average Order Value: $199.31\\n• Unique Customers: 183\\n• Conversion Rate: 4.2%\",\"confidence\":\"low\",\"shopifyql_query\":\"SELECT \\n                    COUNT(*) as total_orders,\\n                    SUM(total_price) as total_revenue,\\n                    AVG(total_price) as avg_order_value,\\n                    COUNT(DISTINCT customer_id) as unique_customers\\n                FROM orders \\n                WHERE created_at \\u003e= date_sub(now(), interval 30 day)\",\"data_points\":{\"total_orders\":215,\"total_revenue\":42850.75,\"avg_order_value\":199.31,\"unique_customers\":183,\"time_period\":\"30 days\",\"conversion_rate\":4.2}}"], ["status", "completed"], ["updated_at", "2025-12-27 12:42:42.658096"], ["id", 9]]
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT[0m
+Completed 200 OK in 5ms (Views: 0.1ms | ActiveRecord: 1.5ms | Allocations: 1490)
+
+

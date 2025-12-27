@@ -1,0 +1,24 @@
+FROM ruby:3.1.0-alpine
+
+RUN apk add --update --no-cache \
+    build-base \
+    postgresql-dev \
+    postgresql-client \
+    nodejs \
+    yarn \
+    tzdata \
+    git \
+    curl
+
+WORKDIR /app
+
+COPY shopify_analytics_api/Gemfile shopify_analytics_api/Gemfile.lock ./
+
+RUN bundle config set without 'test' && \
+    bundle install --jobs=4 --retry=3
+
+COPY shopify_analytics_api/ .
+
+EXPOSE 3000
+
+CMD ["bundle", "exec", "rails", "server", "-b", "0.0.0.0"]
